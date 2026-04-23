@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register - ShopNext</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>ShopNext Register</h1>
+      <p class="subtitle">Create your account first.</p>
+      <section class="cards single">
+        <form id="registerForm" class="card">
+          <h2>Register</h2>
+          <label>Name <input type="text" name="name" required /></label>
+          <label>Email <input type="email" name="email" required /></label>
+          <label>Password <input type="password" name="password" minlength="6" required /></label>
+          <button type="submit">Create account</button>
+          <a class="link-btn secondary-link" href="/login.html">Already registered? Login</a>
+          <p id="registerMsg" class="msg"></p>
+        </form>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>

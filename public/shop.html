@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop Home</title>
+    <link rel="stylesheet" href="./shop.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">ShopNext</div>
+      <div class="search">
+        <input type="text" placeholder="Search products..." />
+        <button>Search</button>
+      </div>
+      <nav class="nav-links">
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+        <button id="logoutBtn">Logout</button>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <img
+        src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=1400&q=80"
+        alt="Shopping banner"
+      />
+      <div class="hero-text">
+        <h1>Welcome to your eCommerce home</h1>
+        <p>Orange & white deals, inspired by modern marketplaces.</p>
+      </div>
+    </section>
+
+    <main class="layout">
+      <section>
+        <h2>Popular Products</h2>
+        <div id="products" class="products"></div>
+      </section>
+
+      <aside>
+        <div class="panel">
+          <h3>User Profile</h3>
+          <div id="avatar" class="avatar">U</div>
+          <p id="userInfo" class="empty">Loading user...</p>
+        </div>
+        <div class="panel" style="margin-top: 12px">
+          <h3>My Cart</h3>
+          <ul id="cartList"></ul>
+          <p id="emptyCart" class="empty">Your cart is empty.</p>
+        </div>
+      </aside>
+    </main>
+
+    <script src="./shop.js"></script>
+  </body>
+</html>

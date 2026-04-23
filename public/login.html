@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - ShopNext</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+  </head>
+  <body>
+    <main class="container">
+      <h1>ShopNext Login</h1>
+      <p class="subtitle">Login to open your shopping homepage.</p>
+      <section class="cards single">
+        <form id="loginForm" class="card">
+          <h2>Login</h2>
+          <label>Email <input type="email" name="email" required /></label>
+          <label>Password <input type="password" name="password" required /></label>
+          <button type="submit">Login</button>
+          <div id="googleSignInContainer" class="google-wrap"></div>
+          <a class="link-btn secondary-link" href="/register.html">New user? Register</a>
+          <p id="loginMsg" class="msg"></p>
+        </form>
+      </section>
+    </main>
+    <script src="/config.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
