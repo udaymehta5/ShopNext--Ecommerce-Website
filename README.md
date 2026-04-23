@@ -1,4 +1,4 @@
-# ShopNext - Full Stack eCommerce Demo
+# ShopNext - Full Stack eCommerce Website
 
 ShopNext is a Node.js + Express + MongoDB eCommerce demo project with:
 
